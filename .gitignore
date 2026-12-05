@@ -1,0 +1,10 @@
+# Only the files the live site uses get published.
+# Everything else in this folder (sketches, drafts, unused images) stays private on this Mac.
+/*
+!/.gitignore
+!/index.html
+!/CNAME
+!/images/
+/images/*
+!/images/headshot.jpg
+!/images/quito.jpg
